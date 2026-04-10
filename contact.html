@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" type="text/css" href="main.css"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact</title>
+    </head>
+    <body>
+        <div class="site">
+            <div id="head">
+                <header>
+                    <nav>
+                        <h1 id="school">Muziekschool H&J</h1>
+                        <p>Luisterend oor voor talent!</p>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="overons.html">Over Ons</a></li>
+                            <li><a href="tarieven.html">Tarieven</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                            <li><a href="django/agenda/blog/templates/blog/post_list.html">Agenda</a></li>
+                            <li><a href="jquery/blog.html">Blog</a></li>
+                            <li><a href="mijnapplicatie/public/index.html">Motivatie</a></li>
+                        </ul>
+                    </nav>
+                </header>
+            </div>
+            <div>
+                <section id="een" class="col-3">
+                    <div id="conEen">
+                        <h2>Adresgegevens</h2>
+                        <p>Muziekschool H&J </br>
+                            t.a.v Hannah en Jesse </br>
+                            Industrieterrein 37 </br>
+                            5981 NK Panningen </br>
+                            0123-456789 </br>
+                            muziekschoolhj@inlook.com</p>
+                        <iframe id="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2492.749795912723!2d5.9756215773584165!3d51.33412172334605!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c7485bd60bbd61%3A0x73a8c69eb69bad56!2sNHA%20Opleidingen!5e0!3m2!1sen!2snl!4v1775033519673!5m2!1sen!2snl" 
+                        width="300" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </section>
+                <section id="twee" class="col-8">
+                    <div id="conTwee">
+                        <h2 class="welkomText">Contact</h2>
+                        <h5>U kunt een bericht achterlaten via onderstaand contactformulier.</h5>
+                        <form id="contact">
+                            <label for="fname">Uw voornaam</label>
+                            <input type="text" id="fname" placeholder="Uw voornaam" />
+                            <label for="lname">Uw achternaam</label>
+                            <input type="text" id="lname" placeholder="Uw achternaam" />
+                            <label for="email">Uw e-mailadres</label>
+                            <input type="email" id="email" placeholder="Uw e-mailadres" />
+                            <label for="land">Land</label>
+                            <select id="land">
+                                <option>Nederland</option>
+                                <option>Duitsland</option>
+                                <option>Frankrijk</option>
+                                <option>Spanje</option>
+                            </select>
+                            <label for="bericht">Bericht</label>
+                            <textarea id="bericht" placeholder="Uw bericht hier"></textarea>
+                            <button>Verzend</button>
+                        </form>
+                    </div>
+                </section>
+            </div>
+            <footer><h5 id="foot">© Copyright 2021 Muziekschool H&J </br>
+                (Dit is een oefenopdracht, alle informatie op deze website is fictief.)</h5></footer>
+        </div>
+        
+    </body>
+</html>
